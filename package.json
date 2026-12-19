@@ -42,13 +42,13 @@
     "typecheck": "tsc -b"
   },
   "devDependencies": {
-    "@ocavue/eslint-config": "^4.26.0",
+    "@ocavue/eslint-config": "^4.27.1",
     "@ocavue/tsconfig": "^0.7.1",
     "@types/node": "^24.0.0",
     "eslint": "^10.16.0",
     "knip": "^6.49.0",
     "oxfmt": "^0.80.0",
-    "tsdown": "^0.23.7",
+    "tsdown": "^0.23.10",
     "typescript": "^6.0.3",
     "vite": "^8.4.0",
     "vitest": "^5.1.2"
